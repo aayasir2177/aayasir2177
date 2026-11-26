@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Yasir</h1>
-<h3 align="center">Aspiring DevOps Engineer | K8s Enthusiast | Homelabber</h3>
+<h3 align="center">DevOps & Cloud Engineer | K8s Enthusiast | Homelabber</h3>
 
 <p align="center">
   🌱 Currently learning: <b>Kubernetes and GitOps</b><br>
